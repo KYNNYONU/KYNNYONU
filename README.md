@@ -12,7 +12,7 @@ Come ever whenever you wanna! I'm the friendliest hedge youd ever come across.
 🌟  Note!! : If I'm with friends, unless I still got c + h in my name, come sit over freely!
   🌟 
     
-  <img src= "https://cdn.discordapp.com/attachments/1542238388034338889/1578465043824247056/Untitled105_20261204173614.png?ex=6b144ba0&is=6b12fa20&hm=01d6259c7eded952ebfc85244d228612425d0a61851232188cf20335df49530a&" width="535">
+  <img src= "https://cdn.discordapp.com/attachments/1542238388034338889/1578517899432169533/Untitled105_20261204210515.png?ex=6b147cda&is=6b132b5a&hm=752f92b8e991b076cf85a4b0f19eac8fb16292f16dcec391020cee038ab8a564&" width="535">
      ^
   (By me!)
 

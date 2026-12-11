@@ -21,7 +21,4 @@ Uploading art on here soon
 
 
 16:48 [SA1 Tails] sonak dot ex
-
-falls down to
-
 16:53 [THE SACRIFICIAL LAMB , BUYCD] speed dot excel

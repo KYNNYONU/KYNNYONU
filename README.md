@@ -5,6 +5,8 @@
 
 ✩ . !! ` . **MERRY CHRISTMAS!**
 
+THE BIGGEST SONIC KINNER YOU'LL MEET!! [DOUBLES INT]
+
 Hey! I'm Sonic, but you can call me Kynn!
 
 I don't do much aside from cuddling and resting with the cool people I'm friends with. 

@@ -16,9 +16,8 @@ Come ever whenever you wanna! I'm the friendliest hedge youd ever come across.
 🌟  Note!! : If I'm with friends, unless I still got c + h in my name, come sit over freely!
   🌟 
     
- 
+ I DON'T INVOLVE MYSELF WITH ONGOING DRAMA UNLESS A FRIENDS IS VERY MUCH AFFECTED IN ONE . 
 Uploading art on here soon
-
 
 16:48 [SA1 Tails] sonak dot ex
 16:53 [THE SACRIFICIAL LAMB , BUYCD] speed dot excel
